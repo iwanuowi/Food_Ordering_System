@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:layout_marginRight="15dp"
+
+    >
+
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/imgCategory"
+        android:layout_width="64dp"
+        android:layout_height="64dp"
+        android:src="@drawable/ic_food"
+        android:scaleType="centerCrop"
+        app:shapeAppearanceOverlay="@style/CircleImage"/>
+
+    <TextView
+        android:id="@+id/txtCategory"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Food"
+        android:textSize="13sp"
+        android:textColor="#333333"
+        android:textStyle="bold"
+        android:layout_marginTop="6dp"/>
+</LinearLayout>
